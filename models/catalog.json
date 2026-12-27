@@ -1,0 +1,13 @@
+{
+  "models": [
+    {
+      "id": "naruto-sage",
+      "name": "Naruto Sage animato",
+      "author": "ninjatorrent · rig e animazioni Battery Studio",
+      "license": "CC Attribution",
+      "source": "https://sketchfab.com/3d-models/naruto-sage-161369399a0d4b6e9657023a1bcbfb31",
+      "file": "naruto_sage_animato.glb",
+      "changes": "Articolazione, animazioni di riposo e saluto, palpebre."
+    }
+  ]
+}
